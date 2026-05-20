@@ -133,7 +133,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   width: size.width,
                   height: 200,
                   child: RiveAnimation.asset(
-                    'animated_login_bear.riv',
+                    'assets/animated_login_bear.riv',
                     stateMachines: ['Login Machine'],
                     onInit: (artboard) {
                       _controller = StateMachineController.fromArtboard(
